@@ -1,7 +1,7 @@
 # Якщо не константи — що взагалі залізо може дати WSM на самому початку?
 
 **Статус: ВІДКРИТО, атаковано нижче.** Продовжує пряме питання
-Volodymyr: константи відкладено ("в моїй мові будуть обов'язково, але
+AHAPXICT: константи відкладено ("в моїй мові будуть обов'язково, але
 це відкладем") — питання загострилось до "якщо не константи, то що
 взагалі моє залізо може витягнути з реального світу, на самому початку
 запуску?" Це не нова гілка досліджень — це питання, поставлене напряму
@@ -180,7 +180,7 @@ co-primitive у `distinction-attacked.md` й `hypothesis-a-repetition.md`
 
 ## If not constants, what can real hardware extract at all, at the very start? (English, secondary)
 
-Direct follow-up to Volodymyr's question after constants were shelved
+Direct follow-up to AHAPXICT's question after constants were shelved
 for the language itself. Real inventory of what's actually available at
 early boot on this hardware (all already LIVE/STATIC-CONFIRMED
 elsewhere in this repo): CPU registers, microcode revision, memory map,

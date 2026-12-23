@@ -167,7 +167,7 @@ distinction+identity+time+comparison і віддає WSM лише результ
 
 ## Раунд 3: чи може машина поступово вивести швидкість світла?
 
-**Питання Volodymyr, власне**: чи зможе машина поступово вивести
+**Питання AHAPXICT, власне**: чи зможе машина поступово вивести
 швидкість світла — сама, через послідовні виміри, без готового числа
 ззовні?
 
@@ -237,7 +237,7 @@ distinction+identity+time+comparison і віддає WSM лише результ
 
 ## Раунд 4: раціональність за означенням проти ірраціональності за структурою
 
-**Спостереження Volodymyr, власне**: якщо хочемо міряти в десяткових
+**Спостереження AHAPXICT, власне**: якщо хочемо міряти в десяткових
 одиницях, нам потрібна константа, яка раціональна — точність
 ірраціональних чисел нам не підходить.
 
@@ -359,7 +359,7 @@ strict superset of Path A's requirements, not cheaper; the
 raw-physical-match rescue for comparison closed (a comparator with a
 threshold is still comparison, just implemented in transistors).
 
-Round 3 (Volodymyr's own question): could a machine gradually derive
+Round 3 (AHAPXICT's own question): could a machine gradually derive
 the speed of light through successive measurement? Verified: the
 historical convergence (Rømer, Bradley, Fizeau, Foucault, Michelson,
 1676-1920s) is real and genuinely gradual — a fair real-world example of
@@ -376,7 +376,7 @@ authorized): measure real signal-propagation delay in a real physical
 medium (e.g. a cable's velocity factor, ~0.66c) — real `PLURAL INTERNAL`
 data, not a `SINGULAR EXTERNAL`-independent discovery of `c` itself.
 
-Round 4 (Volodymyr's own observation): decimal measurement needs a
+Round 4 (AHAPXICT's own observation): decimal measurement needs a
 rational constant, because irrational precision doesn't fit. Verified
 and confirmed exactly: all seven 2019 SI defining constants (ΔνCs, c, h,
 elementary charge e, k, Nₐ, Kcd) are exact, finite-decimal (hence
