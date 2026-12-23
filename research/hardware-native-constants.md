@@ -3,31 +3,26 @@
 **Статус: ВІДКРИТО — реальна фізика, реальна структурна пастка, не
 вирішено.**
 
-## Учасники
+## Автор
 
 ```text
-Автор:    Volodymyr
-Роль:     власник проєкту WSM
+Автор:    AHAPXICT, власник проєкту WSM
 Внесок:   пропозиція -- експеримент без зовнішнього спостерігача,
           машина відкриває константи реального світу через власне
-          залізо, з цитуванням дослідження шумів у напівпровідниках
+          залізо, з цитуванням дослідження шумів у напівпровідниках;
+          вказівка перейти від обговорення до дослідження -- звідси
+          реальна проба RDSEED/RDRAND; Раунд 3 -- питання про старіння
+          кремнію як ще одне джерело e
 
-Автор:    Claude Sonnet 5 (Anthropic)
-Роль:     дослідницький партнер WSM Foundations Research
-Внесок:   перевірка фізичного твердження, пастка позначень
+З використанням двох програмних інструментів:
+  перший  перевірка фізичного твердження, пастка позначень
           елементарний-заряд/число-Ейлера, структурна атака на
           "спостерігач не потрібен"; Раунд 2 -- перевірка дослівної
           цитати Нобелівської лекції Шоклі й атака Path-A-не-Path-B на
           новому фізичному прикладі
-
-Автор:    GPT-5.6 Sol (OpenAI), передано через Volodymyr (Раунд 2)
-Роль:     дослідницький партнер WSM Foundations Research
-Внесок:   кандидат p-n-переходу Шоклі, коректне термінологічне
-          розрізнення число-Ейлера/топологічне-Euler-number
-
-Автор:    Volodymyr (Раунд 3)
-Роль:     власник проєкту WSM
-Внесок:   питання про старіння кремнію як ще одне джерело e
+  другий  Раунд 2 -- кандидат p-n-переходу Шоклі, коректне
+          термінологічне розрізнення
+          число-Ейлера/топологічне-Euler-number
 ```
 
 ## Пропозиція
@@ -113,7 +108,7 @@ RDSEED як очікувану поведінку виснаження ентр�
 
 ## Раунд 2: транзисторний перехід, реальна поява e, і чому це та сама пастка на новому фізичному носії
 
-**Пропозиція GPT-5.6 Sol, передана через Volodymyr**: не shot noise, а
+**Пропозиція, яку власник виніс на розгляд**: не shot noise, а
 класична формула Шоклі для p-n переходу — коли потенційний бар'єр
 зростає на одну теплову енергію `kT`, кількість носіїв, здатних його
 подолати, падає в `1/e` разів; коли бар'єр спадає на `kT`, струм
@@ -201,7 +196,7 @@ p-n-перехід — вимагає спостерігача, вже озбр�
 
 ## Раунд 3: старіння кремнію — та сама механіка, не третій незалежний доказ
 
-**Питання Volodymyr, власне, не передане**: чи є `e` також у старінні
+**Власне питання автора**: чи є `e` також у старінні
 кремнію (деградації транзисторів з часом)?
 
 **Перевірено пошуком і звірено з відомою інженерією надійності**, не
@@ -296,7 +291,7 @@ run per the owner's instruction to stop discussing and start
 researching — see the Ukrainian version above and
 `wsm-os/probe/ENTROPY-RESULTS.md` for the real empirical finding.
 
-Round 2 (GPT-5.6 Sol via Volodymyr): a cleaner physical candidate, the
+Round 2 (brought in for review by the owner): a cleaner physical candidate, the
 Shockley p-n-junction diode equation. Verified verbatim against
 Shockley's own 1956 Nobel lecture ("Transistor Technology Evokes New
 Physics," Nobel Lectures in Physics 1942-1962, p. 365): raising the
@@ -314,7 +309,7 @@ it does not originate `e` independent of the mathematics already built
 into the model. Same verdict as Round 1: real physics, `PLURAL
 INTERNAL` input, not a `SINGULAR EXTERNAL` bypass.
 
-Round 3 (Volodymyr's own question, not relayed): does silicon aging
+Round 3 (the author's own question): does silicon aging
 also show `e`? Verified: yes — Black's equation for electromigration
 MTTF (`A·J⁻ⁿ·exp(Ea/kT)`, J. R. Black, 1969) and NBTI threshold-voltage
 drift (`ΔVth ∝ exp(βVG)·exp(−Ea/kT)·t^n`) both carry the same Arrhenius

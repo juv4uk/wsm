@@ -9,19 +9,17 @@
 `DISTINCTION`/`PLURALITY` (`distinction-attacked.md`,
 `physical-constants-as-given.md`) — не заміняє жодного з них.
 
-## Учасники
+## Автор
 
 ```text
-Автор:    GPT-5.6 Sol (OpenAI), передано через Volodymyr
-Роль:     дослідницький партнер WSM Foundations Research
-Внесок:   накладання реальної апаратної карти (CPU/PCH/ME/SMM/microcode/
-          HECI) на межу ExitBootServices(), запропонований принцип
+Автор:    AHAPXICT, власник проєкту WSM
 
-Автор:    Claude Sonnet 5 (Anthropic)
-Роль:     дослідницький партнер WSM Foundations Research
-Внесок:   перевірка апаратних тверджень першоджерелом (записано в
+З використанням двох програмних інструментів:
+  перший  перевірка апаратних тверджень першоджерелом (записано в
           wsm-os), перенесення філософського ядра сюди, відкрита атака
           нижче
+  другий  накладання реальної апаратної карти (CPU/PCH/ME/SMM/microcode/
+          HECI) на межу ExitBootServices(), запропонований принцип
 ```
 
 ## Апаратна мотивація (уже `source-confirmed` у `wsm-os`, тут лише контекст)

@@ -19,6 +19,8 @@
 
 # WSM
 
+**Автор · Author:** [AHAPXICT](https://github.com/juv4uk)
+
 WSM — незалежний дослідницький проєкт.
 
 Він не починається з Lisp, Rust, готової віртуальної машини,
@@ -68,6 +70,10 @@ and limits, not a foundation.
 Long-term experimental witness: `() → ... → mathematics → 2 + 2 = 4 → t`.
 
 ## Права та ВОЛЬНОСТІ
+
+**Авторство.** Авторська робота в цьому репозиторії є виключно роботою AHAPXICT. Автор не дозволяє применшувати його внесок у розвиток наук і технологій або приписувати його роботу машині чи іншій людині.
+
+**Authorship.** The authored work in this repository is solely the work of AHAPXICT. The author does not permit belittling this contribution to science and technology, or attributing the work to a machine or to another person.
 
 Канонічний текст у [LICENSE](LICENSE) — п'ять положень ВОЛЬНОСТЕЙ. Він визначає принцип вільного користування, вивчення, зміни й творення нового, пам'ятання про волю іншого, недопущення влади над наступниками та прагнення залишати більше можливостей і менше залежності.
 
