@@ -49,6 +49,24 @@ Assembly використовується як дослідницький інс
 
 ---
 
+## Дослідження
+
+Тринадцять записів шляху від `()` — разом зі спростованими здогадами:
+
+- [Кандидат на перший крок: `()` → branch](research/first-step-candidate.md)
+- [`()` — це відсутність твердження, а не відсутність стану](research/unclaimed-state-not-void.md)
+- [Розрізнення під ударом: можливе коло з множинністю](research/distinction-attacked.md)
+- [Три відношення: requires, equivalent, co-primitive](research/three-relations-formalized.md)
+- [Дві здогадки про шлях до математики](research/hypothesis-a-repetition.md)
+- [Зверху вниз: від наявної математики до `()`](research/top-down-from-mathematics.md)
+- [Прогалина спостерігача](research/the-observer-gap.md)
+- [Походження замість виведення](research/provenance-foundation.md)
+- [Фізичні сталі як дане](research/physical-constants-as-given.md)
+- [Стала тонкої структури α](research/fine-structure-constant-alpha.md)
+- [Чи може машина відкрити власні сталі](research/hardware-native-constants.md)
+- [Що залізо дає на самому початку](research/boot-time-extraction-attacked.md)
+- [Межі, у яких стоїть WSM](research/handoff-state.md)
+
 ## WSM (English)
 
 WSM is an independent research project.
