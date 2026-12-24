@@ -23,6 +23,10 @@
 
 WSM — незалежний дослідницький проєкт.
 
+**Місце в екосистемі:** орган «Насіння й досліди» — дослідження вихідних підстав обчислення, а не готової реалізації.
+
+**Стик із [wsm-os](https://github.com/juv4uk/wsm-os):** сусідній проєкт перевіряє на реальному залізі лише можливості, уже сформульовані в WSM. Його відповідь — чи можна реалізувати потрібну можливість і якою ціною; апаратна наявність функції сама по собі не стає семантикою WSM. Технічні проби й сирі докази живуть у `wsm-os`, а тут залишаються висновки, що обмежують дизайн ([стан передачі](research/handoff-state.md)).
+
 Він не починається з Lisp, Rust, готової віртуальної машини,
 Boolean-моделі, системи типів чи заздалегідь визначеної математики.
 
@@ -70,6 +74,10 @@ Assembly використовується як дослідницький інс
 ## WSM (English)
 
 WSM is an independent research project.
+
+**Place in the ecosystem:** the Seed and Experiments organ — research into the foundations of computation, not a predefined implementation.
+
+**Connection to [wsm-os](https://github.com/juv4uk/wsm-os):** the sibling project tests on real hardware only capabilities already formulated by WSM. It reports whether a requested capability can be implemented and at what cost; a hardware feature does not become WSM semantics merely because it exists. Hardware probes and raw evidence live in `wsm-os`; this repository keeps the conclusions that constrain WSM's design ([handoff state](research/handoff-state.md)).
 
 It does not begin from Lisp, Rust, an existing virtual machine,
 a Boolean model, a type system, or a predefined mathematics.
